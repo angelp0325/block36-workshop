@@ -24,7 +24,7 @@ SET row_security = off;
 CREATE DATABASE mainframe_override WITH TEMPLATE = template0 ENCODING = 'UTF8' LOCALE_PROVIDER = libc LOCALE = 'C';
 
 
-\connect mainframe_override
+-- \connect mainframe_override
 
 SET statement_timeout = 0;
 SET lock_timeout = 0;
